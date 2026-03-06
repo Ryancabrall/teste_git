@@ -1,1 +1,1 @@
-esse éum projeto de tete para o git 
+esse é um projeto de tete para o git 
